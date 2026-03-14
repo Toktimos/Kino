@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KinoSky — Смотреть фильмы и сериалы онлайн</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="topbar">
+        <a href="#" class="logo">Kino<span>Sky</span></a>
+        <button id="signInBtn" class="sign-btn" type="button">Войти</button>
+      </nav>
+
+      <div class="hero-content">
+        <h1>Фильмы, сериалы и многое другое без ограничений</h1>
+        <p>Смотрите где угодно. Отменить подписку можно в любое время.</p>
+        <p class="subtitle">Готовы смотреть? Введите email, чтобы оформить или возобновить подписку.</p>
+        <form class="email-form" id="emailForm">
+          <input id="emailInput" type="email" placeholder="Email" required />
+          <button class="cta" type="submit">Начать смотреть ></button>
+        </form>
+      </div>
+    </header>
+
+    <main>
+      <section class="row-section">
+        <h2>Популярное на KinoSky</h2>
+        <div class="poster-row">
+          <article class="poster">Тень Города</article>
+          <article class="poster">Последний Код</article>
+          <article class="poster">Арктика 13</article>
+          <article class="poster">Глубина</article>
+          <article class="poster">Пульс Ночи</article>
+          <article class="poster">Сигнал 404</article>
+        </div>
+      </section>
+
+      <section class="feature">
+        <div>
+          <h2>Смотрите на телевизоре</h2>
+          <p>Smart TV, PlayStation, Xbox, Chromecast, Apple TV, Blu-ray-плееры и не только.</p>
+        </div>
+        <div class="feature-media media-tv"></div>
+      </section>
+
+      <section class="feature reverse">
+        <div>
+          <h2>Загружайте и смотрите офлайн</h2>
+          <p>Сохраняйте любимые фильмы и сериалы, чтобы смотреть без интернета.</p>
+        </div>
+        <div class="feature-media media-mobile"></div>
+      </section>
+
+      <section class="faq">
+        <h2>Часто задаваемые вопросы</h2>
+        <div class="faq-list">
+          <button class="faq-item" type="button">
+            <span>Что такое KinoSky?</span>
+            <span>+</span>
+          </button>
+          <div class="faq-content">KinoSky — сервис для просмотра фильмов и сериалов по подписке.</div>
+
+          <button class="faq-item" type="button">
+            <span>Сколько стоит подписка?</span>
+            <span>+</span>
+          </button>
+          <div class="faq-content">План начинается от 299 ₽ в месяц. Отменить можно в любой момент.</div>
+
+          <button class="faq-item" type="button">
+            <span>Где можно смотреть?</span>
+            <span>+</span>
+          </button>
+          <div class="faq-content">На телефоне, планшете, ноутбуке и телевизоре.</div>
+        </div>
+      </section>
+    </main>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <footer>
+      <p>Вопросы? Звоните 8-800-000-00-00</p>
+      <p>© 2026 KinoSky</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
